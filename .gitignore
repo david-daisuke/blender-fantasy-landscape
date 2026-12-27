@@ -1,0 +1,16 @@
+# Blenderの一時バックアップファイル
+*.blend1
+*.blend2
+*.blend@
+
+# 中間連番フレーム画像（容量が大きいためGit管理外にし、完成動画と代表スクショを残す）
+renders/frames/
+*.tmp
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
