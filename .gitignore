@@ -7,6 +7,7 @@
 renders/frames/
 renders/subtitles/
 renders/audio_tmp/
+renders/making_of_tmp/
 *.tmp
 
 # Pythonキャッシュ

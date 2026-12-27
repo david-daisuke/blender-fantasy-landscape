@@ -91,3 +91,18 @@ Blender 5.3.1 の導入から幻想的な20秒風景動画の完成まで、全�
 | 2.0s（タイトル） | 7.5s（ストーリー解説） | 12.5s（演出解説） | 17.5s（クレジット） |
 | --- | --- | --- | --- |
 | ![2s](screenshots/07_titled_02s.png) | ![7.5s](screenshots/08_titled_07s.png) | ![12.5s](screenshots/09_titled_12s.png) | ![17.5s](screenshots/10_titled_17s.png) |
+
+## 工程8: 「人力 vs AI自動化」7分間メイキング比較動画の制作
+
+全工程を「もし人力（GUI手作業＋手動編集）でやったらどうなるか？」という視点で振り返る、全12チャプター・**7分00秒（420.0秒）** の比較解説動画（`output/making_of_manual_vs_ai_7m.mp4`）を制作しました。
+
+- **スクリプト**: `scripts/06_build_making_of_7m.py`
+- **仕様**: 1280×720 / 24fps / **7分00秒（420.0秒）** / H.264 + AAC 160kbps stereo / **12.09 MB**
+- **タイムライン記録**: `output/making_of_timeline.json`
+- **制作時の調整・修正ログ**:
+  1. 初回テスト（`rate=-1`）は合計 **8分59秒** と長めになったため、話速を `rate=2` に調整して目標の **7分00秒** にぴったり収めた
+  2. `ffmpeg` の `sidechaincompress` フィルタで `[vox]` を2回参照していた箇所を `asplit=2[vox_sc][vox_mix]` に修正し、声の区間だけBGMを下げる自動ダッキングを正常化
+
+| オープニング (01/12) | 質感・ライティング比較 (06/12) | 所要時間比較チャート (12/12) |
+| --- | --- | --- |
+| ![Opening](screenshots/11_making_of_opening.png) | ![Materials](screenshots/12_making_of_debug.png) | ![Summary](screenshots/13_making_of_summary.png) |

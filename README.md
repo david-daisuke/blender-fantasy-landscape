@@ -10,18 +10,27 @@ Blender 5.3.1 のインストールから、Python スクリプトによる 3D �
 
 ## 成果物一覧
 
+- **`output/making_of_manual_vs_ai_7m.mp4`** — **全工程解説・人力 vs AI自動化 比較動画（ちょうど7分00秒）**（1280×720, 24fps, 12チャプター, H.264 + AAC, 12.1 MB）
+- **`output/making_of_timeline.json`** — 7分動画の各チャプター開始時刻・再生時間メタデータ
 - **`output/fantasy_landscape_20s_narrated.mp4`** — **字幕＋BGM＋日本語ナレーション付き完成動画**（1280×720, 24fps, 20秒, H.264 + AAC, 6.04 MB）
 - **`output/fantasy_landscape_20s.mp4`** — 映像のみのベース20秒動画（1280×720, 24fps, 480フレーム, H.264, 4.33 MB）
 - **`output/fantasy_landscape.blend`** — Blender 5.3.1 プロジェクトファイル（GUIで開いて編集・再レンダリング可能）
 - **`output/ambient_bgm.wav` / `output/final_mix.wav`** — プロシージャル生成のアンビエントBGMとナレーション込み最終ミックス音声
-- **`screenshots/`** — 各工程のスクリーンショット（計10枚: 3D構築6枚＋テロップ合成後4枚）
+- **`screenshots/`** — 各工程のスクリーンショット（計13枚: 3D構築6枚＋テロップ合成後4枚＋7分比較動画3枚）
 - **`scripts/`** — 日本語コメント付きの Python スクリプト
   - `scripts/01_build_scene.py` — シーン全体の構築・マテリアル・ライティング・Bloom・20秒アニメーション設定・工程スクショ出力
   - `scripts/02_render_animation.py` — 20秒動画（H.264 MP4）のレンダリング実行スクリプト
   - `scripts/03_generate_audio.py` — アンビエントBGM（シンセパッド＋ベル音）と日本語ナレーション（SAPI）生成・ダッキングミックス
   - `scripts/04_generate_subtitles.py` — Pillow（游明朝／游ゴシック）で発光グロウ付き日本語タイトル・解説テロップ透過PNG生成
   - `scripts/05_compose_final_video.py` — `ffmpeg` で動画・フェード付きテロップ・音声を統合し確認スクショを抽出
+  - `scripts/06_build_making_of_7m.py` — 全12章・約7分00秒の「人力 vs AI自動化」メイキング比較動画を自動生成
 - **`PROCESS.md`** — 作業工程・環境・改善履歴の詳細ログ
+
+## メイキング比較動画（7分00秒）プレビュー
+
+| オープニング (01/12) | 質感・ライティング比較 (06/12) | 所要時間比較チャート (12/12) |
+| --- | --- | --- |
+| ![Opening](screenshots/11_making_of_opening.png) | ![Materials](screenshots/12_making_of_debug.png) | ![Summary](screenshots/13_making_of_summary.png) |
 
 ## テロップ・演出プレビュー
 

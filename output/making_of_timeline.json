@@ -1,0 +1,86 @@
+[
+  {
+    "id": "01_opening",
+    "title": "Blender × Python vs 人力",
+    "start_s": 0.0,
+    "duration_s": 27.34,
+    "speech_s": 23.68
+  },
+  {
+    "id": "02_overview",
+    "title": "ゴールと全9工程マップ",
+    "start_s": 27.34,
+    "duration_s": 32.5,
+    "speech_s": 28.84
+  },
+  {
+    "id": "03_install",
+    "title": "Blender 5.3.1 導入と環境構築",
+    "start_s": 59.84,
+    "duration_s": 34.55,
+    "speech_s": 30.89
+  },
+  {
+    "id": "04_blocking",
+    "title": "ブロッキング（基本レイアウト）",
+    "start_s": 94.39,
+    "duration_s": 37.12,
+    "speech_s": 33.46
+  },
+  {
+    "id": "05_props",
+    "title": "ディテール配置（330点以上の要素）",
+    "start_s": 131.51,
+    "duration_s": 33.85,
+    "speech_s": 30.19
+  },
+  {
+    "id": "06_materials",
+    "title": "マテリアルとライティング設計",
+    "start_s": 165.36,
+    "duration_s": 35.43,
+    "speech_s": 31.77
+  },
+  {
+    "id": "07_debug",
+    "title": "実戦トラブル対処と品質改善",
+    "start_s": 200.79,
+    "duration_s": 38.1,
+    "speech_s": 34.44
+  },
+  {
+    "id": "08_animation",
+    "title": "20秒アニメーションとキーフレーム",
+    "start_s": 238.88,
+    "duration_s": 35.96,
+    "speech_s": 32.3
+  },
+  {
+    "id": "09_render",
+    "title": "レンダリング（480フレーム出力）",
+    "start_s": 274.85,
+    "duration_s": 33.08,
+    "speech_s": 29.43
+  },
+  {
+    "id": "10_audio",
+    "title": "BGM合成と日本語ナレーション",
+    "start_s": 307.93,
+    "duration_s": 37.65,
+    "speech_s": 33.99
+  },
+  {
+    "id": "11_compose",
+    "title": "テロップデザインと最終統合",
+    "start_s": 345.58,
+    "duration_s": 33.59,
+    "speech_s": 29.93
+  },
+  {
+    "id": "12_summary",
+    "title": "人力 vs AI自動化 総合比較",
+    "start_s": 379.17,
+    "duration_s": 40.83,
+    "speech_s": 37.17
+  }
+]
